@@ -6,9 +6,13 @@ Complete 3D mechanical design, assembly verification, DMU Kinematics simulation,
 
 ## DMU Kinematics Animation (CATIA V5)
 
-https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm/raw/main/media/AR4_MK5_DMU_Kinematics.mp4
 
-> *(Click the video above or open [`media/AR4_MK5_DMU_Kinematics.mp4`](media/AR4_MK5_DMU_Kinematics.mp4) to watch the 6-DOF CATIA V5 DMU Kinematics simulation.)*
+
+https://github.com/user-attachments/assets/0833bc10-2e59-4079-a963-3c5038e0c638
+
+
+
+> *(Click the video above or open [`AR4_MK5_DMU_Kinematics.mp4`](AR4_MK5_DMU_Kinematics.mp4) to watch the 6-DOF CATIA V5 DMU Kinematics simulation.)*
 
 ---
 
@@ -16,7 +20,7 @@ https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm/raw/main/media/AR4
 
 | Full 6-DOF Zero-Pose (`AR4_MK5_MAIN`) | J1 Base & J2 Shoulder Drive | J4/J5/J6 Forearm & Wrist Internals |
 | :---: | :---: | :---: |
-| ![Full Assembly](media/catia_full_assembly.jpg) | ![J1-J2 Shoulder](media/catia_j1_j2_shoulder.jpg) | ![J4-J6 Wrist](media/catia_j4_j5_j6_wrist.jpg) |
+| ![Full Assembly](catia_full_assembly.jpg) | ![J1-J2 Shoulder](catia_j1_j2_shoulder.jpg) | ![J4-J6 Wrist](catia_j4_j5_j6_wrist.jpg) |
 
 ---
 
@@ -27,7 +31,7 @@ https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm/raw/main/media/AR4
 - **25+ COTS components** integrated from supplier CAD (Stepperonline geared stepper & linear motors, McMaster-Carr tapered/needle roller bearings, axial thrust stacks, timing pulleys, and guide rods)
 - **Zero-overconstraint assembly tree** verified via CATIA V5 Degrees-of-Freedom analysis, Clash Analysis, and DMU Kinematics across all 6 joint limits
 
-![Master CATIA Product Tree](media/fig00_master_tree.png)
+![Master CATIA Product Tree](fig00_master_tree.png)
 
 ---
 
@@ -46,30 +50,15 @@ https://github.com/dinneyounes-stack/AR4-MK5-6DOF-Robotic-Arm/raw/main/media/AR4
 
 | Exploded 6-DOF Architecture | Zero-Pose DH Kinematic Stackup |
 | :---: | :---: |
-| ![Exploded Master](media/fig08_AR4_MK5_MAIN_exploded.png) | ![Assembled Master](media/fig08_AR4_MK5_MAIN_assembled.png) |
+| ![Exploded Master](fig08_AR4_MK5_MAIN_exploded.png) | ![Assembled Master](fig08_AR4_MK5_MAIN_assembled.png) |
 
 ---
 
-## Repository Structure
+## Key Documentation & Scripts
 
-```text
-AR4-MK5-6DOF-Robotic-Arm/
-├── README.md
-├── docs/
-│   ├── AR4_MK5_Visual_Assembly_Guide.pdf     # 8-chapter 300 DPI CATIA V5 visual assembly guide
-│   └── AR4_MK5_Extracted_Dimensions.md       # Complete STL metrology, datums & assembly traps
-├── media/
-│   ├── AR4_MK5_DMU_Kinematics.mp4            # CATIA V5 DMU Kinematics simulation video
-│   ├── catia_full_assembly.jpg               # Full 6-DOF CATIA V5 zero-pose assembly
-│   ├── catia_j1_j2_shoulder.jpg              # J1 base & J2 NEMA 23 shoulder close-up
-│   ├── catia_j4_j5_j6_wrist.jpg              # J4/J5/J6 forearm & open J5 carrier close-up
-│   └── fig00 / fig08 3D CAD renders          # Programmatic 300 DPI exploded & DH stackup figures
-├── scripts/
-│   ├── ar4_assembly_kinematics.py            # Python rigid-body kinematics & COTS proxy builder
-│   ├── ar4_3d_renderer.py                    # 300 DPI technical 3D CAD renderer
-│   └── generate_visual_assembly_guide.py     # Automated Word/PDF visual assembly guide generator
-└── matlab/                                   # Part 2: MATLAB & Simulink kinematics & trajectory control (in progress)
-```
+- [`AR4_MK5_Visual_Assembly_Guide.pdf`](AR4_MK5_Visual_Assembly_Guide.pdf) — 8-chapter 300 DPI CATIA V5 visual assembly guide
+- [`AR4_MK5_Extracted_Dimensions.md`](AR4_MK5_Extracted_Dimensions.md) — Complete STL metrology, datums & assembly traps
+- [`ar4_assembly_kinematics.py`](ar4_assembly_kinematics.py) / [`ar4_3d_renderer.py`](ar4_3d_renderer.py) / [`generate_visual_assembly_guide.py`](generate_visual_assembly_guide.py) — Python 3D kinematics, 300 DPI CAD renderer & guide generator
 
 ---
 
